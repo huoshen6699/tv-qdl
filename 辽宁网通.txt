@@ -633,7 +633,7 @@ http://39.135.126.62/hwottcdn.ln.chinamobile.com/34/16/88888888/281636283/index.
 #EXTINF:-1 tvg-id="1" tvg-name="水浒传" tvg-logo="https://gitee.com/yuexintv/aaa/raw/master/tb/水浒传.png" group-title="水浒全集",水浒传43
 http://39.135.126.62/hwottcdn.ln.chinamobile.com/34/16/88888888/281636268/index.m3u8
 #EXTINF:-1 tvg-id="1" tvg-name="重温经典" tvg-logo="https://gitee.com/yuexintv/aaa/raw/master/tb/重温经典.png" group-title="影视频道",重温经典
-https://ott.lnitv.cn/CBN.php?id=30167
+https://lnitv.cn:9090/lnitv_live/2688881222980804/90248.m3u8
 
 
 
