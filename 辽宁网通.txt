@@ -199,7 +199,8 @@ http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227431/index.m
 http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227730/index.m3u8
 #EXTINF:-1 tvg-id="1" tvg-name="风云剧场" tvg-logo="https://gitee.com/yuexintv/aaa/raw/master/tb/风云剧场.png" group-title="影视频道",风云剧场
 http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227736/index.m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="怀旧剧场" tvg-logo="https://gitee.com/yuexintv/aaa/raw/master/tb/怀旧剧场.png" group-title="影视频道",怀旧剧场http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227733/index.m3u8
+#EXTINF:-1 tvg-id="1" tvg-name="怀旧剧场" tvg-logo="https://gitee.com/yuexintv/aaa/raw/master/tb/怀旧剧场.png" group-title="影视频道",怀旧剧场
+http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227733/index.m3u8
 #EXTINF:-1 tvg-id="1" tvg-name="金鹰卡通" tvg-logo="https://gitee.com/yuexintv/aaa/raw/master/tb/金鹰卡通.png" group-title="少儿频道",金鹰卡通
 http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227669/index.m3u8
 #EXTINF:-1 tvg-id="1" tvg-name="优漫卡通" tvg-logo="https://gitee.com/yuexintv/aaa/raw/master/tb/优漫卡通.png" group-title="少儿频道",优漫卡通
